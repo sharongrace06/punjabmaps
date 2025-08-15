@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a060a73246c365a0617f7f699b9e0ea4 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style="
+    position: fixed;
+    bottom: 10px; left: 50%; transform: translateX(-50%);
+    background-color: white; color: black;
+    padding: 8px 15px; border-radius: 5px;
+    font-size: 14px; font-weight: bold;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    z-index: 9999;
+">
+    Total Locations Marked: 15
+</div>
+    
+            <div class="folium-map" id="map_a060a73246c365a0617f7f699b9e0ea4" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a060a73246c365a0617f7f699b9e0ea4 = L.map(
+                "map_a060a73246c365a0617f7f699b9e0ea4",
+                {
+                    center: [30.66064602666667, 76.75305035333334],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_27ee025057fe586da71bd4423bbf5334 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_27ee025057fe586da71bd4423bbf5334.addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var marker_1a22d1fc6bc4acbda480e99503bdadc1 = L.marker(
+                [30.8446676, 75.6720854],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_c1955906f95fa59c494d38d7651a35d5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_1a22d1fc6bc4acbda480e99503bdadc1.bindTooltip(
+                `<div>
+                     Mullanpur ,Punjab,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1a22d1fc6bc4acbda480e99503bdadc1.setIcon(icon_c1955906f95fa59c494d38d7651a35d5);
+            
+    
+            var marker_13da585d3ad378355f4d7ba0207642b9 = L.marker(
+                [30.7333148, 76.7794179],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_a8ab1a5333e33398b9f22ac25bbc22e4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_13da585d3ad378355f4d7ba0207642b9.bindTooltip(
+                `<div>
+                     Chandigarh,Chandigarh,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_13da585d3ad378355f4d7ba0207642b9.setIcon(icon_a8ab1a5333e33398b9f22ac25bbc22e4);
+            
+    
+            var marker_7024dbb356df8e5ff88527fe24ae1437 = L.marker(
+                [31.9653946, 74.910927],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_14972564796de876ad79aa647505dd67 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_7024dbb356df8e5ff88527fe24ae1437.bindTooltip(
+                `<div>
+                     Ramdas Darbar,Punjab,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7024dbb356df8e5ff88527fe24ae1437.setIcon(icon_14972564796de876ad79aa647505dd67);
+            
+    
+            var marker_1c0347261251667ce2c2ffe4799f408c = L.marker(
+                [30.7690673, 76.7498044],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_6213094b39510b85116019a0af0ff4c2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_1c0347261251667ce2c2ffe4799f408c.bindTooltip(
+                `<div>
+                     Dhanas,Punjab,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1c0347261251667ce2c2ffe4799f408c.setIcon(icon_6213094b39510b85116019a0af0ff4c2);
+            
+    
+            var marker_020ddc1ded089d67de720616b7f795d8 = L.marker(
+                [30.8422432, 75.8577528],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_60b347fafc7aeb00be52e981f64425e9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_020ddc1ded089d67de720616b7f795d8.bindTooltip(
+                `<div>
+                     Janta Colony,Punjab,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_020ddc1ded089d67de720616b7f795d8.setIcon(icon_60b347fafc7aeb00be52e981f64425e9);
+            
+    
+            var marker_9386fd7522ca2f2be70fcec905c8a8fb = L.marker(
+                [31.5143178, 75.911483],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_fd11dd2bd63215d9f5317da556f031b0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_9386fd7522ca2f2be70fcec905c8a8fb.bindTooltip(
+                `<div>
+                     Hoshiarpur,Punjab,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9386fd7522ca2f2be70fcec905c8a8fb.setIcon(icon_fd11dd2bd63215d9f5317da556f031b0);
+            
+    
+            var marker_ffdefb6a52c4cd7cf4aa9dd298fafeb7 = L.marker(
+                [30.8112749, 76.7057407],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_85d166cb97d23b351f85e727c7fd98dd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_ffdefb6a52c4cd7cf4aa9dd298fafeb7.bindTooltip(
+                `<div>
+                     Omaxe,Punjab,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ffdefb6a52c4cd7cf4aa9dd298fafeb7.setIcon(icon_85d166cb97d23b351f85e727c7fd98dd);
+            
+    
+            var marker_2429b4295e12848cc914466a56f66db9 = L.marker(
+                [30.9344398, 77.093139],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_e3e562ccd04e6d78c5ccf446e8efed13 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_2429b4295e12848cc914466a56f66db9.bindTooltip(
+                `<div>
+                     Basal,Solan, Himachal,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2429b4295e12848cc914466a56f66db9.setIcon(icon_e3e562ccd04e6d78c5ccf446e8efed13);
+            
+    
+            var marker_aa227429cb74f2f2dbf3417e1446b2a6 = L.marker(
+                [30.9229634, 77.0981743],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_06f69be82c8df07942f8cdfa72085049 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_aa227429cb74f2f2dbf3417e1446b2a6.bindTooltip(
+                `<div>
+                     Chambaghat,Solan, Himachal,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_aa227429cb74f2f2dbf3417e1446b2a6.setIcon(icon_06f69be82c8df07942f8cdfa72085049);
+            
+    
+            var marker_c218cb08ba0a89dbde9c3db5813f175d = L.marker(
+                [30.9084245, 77.0999031],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_8ec648711e074354c5dfd7475cf17f42 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_c218cb08ba0a89dbde9c3db5813f175d.bindTooltip(
+                `<div>
+                     Slogada,Solan, Himachal,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c218cb08ba0a89dbde9c3db5813f175d.setIcon(icon_8ec648711e074354c5dfd7475cf17f42);
+            
+    
+            var marker_d39d6ee01a282b578f16bd8f7f045c83 = L.marker(
+                [30.9084245, 77.0999031],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_cc305139601d854860ff71b4b0f77d53 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_d39d6ee01a282b578f16bd8f7f045c83.bindTooltip(
+                `<div>
+                     Solan,Solan, Himachal,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d39d6ee01a282b578f16bd8f7f045c83.setIcon(icon_cc305139601d854860ff71b4b0f77d53);
+            
+    
+            var marker_375c991ed28621a146844b028174efc2 = L.marker(
+                [31.0079297, 77.0881034],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_57f1228455a93900b3fb4e7838f2b354 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_375c991ed28621a146844b028174efc2.bindTooltip(
+                `<div>
+                     Waknaghat,Solan, Himachal,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_375c991ed28621a146844b028174efc2.setIcon(icon_57f1228455a93900b3fb4e7838f2b354);
+            
+    
+            var marker_ae3acea7232cd60d90286136c044b709 = L.marker(
+                [29.9680035, 77.5552066],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_18b11f591ee0fe1ff5a00cc9dbc345b4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_ae3acea7232cd60d90286136c044b709.bindTooltip(
+                `<div>
+                     Saharanpur,Uttar Pradesh,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ae3acea7232cd60d90286136c044b709.setIcon(icon_18b11f591ee0fe1ff5a00cc9dbc345b4);
+            
+    
+            var marker_1cb33b89547af0c8cd9e2164e9956677 = L.marker(
+                [28.0912061, 77.9920655],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_c20a42ac2e5b9f95306317bfcedd8e1c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_1cb33b89547af0c8cd9e2164e9956677.bindTooltip(
+                `<div>
+                     Mujhapar Nagar,Uttar Pradesh,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1cb33b89547af0c8cd9e2164e9956677.setIcon(icon_c20a42ac2e5b9f95306317bfcedd8e1c);
+            
+    
+            var marker_106d9581341299b18b06ca6a262defab = L.marker(
+                [29.6880187, 77.6820491],
+                {
+}
+            ).addTo(map_a060a73246c365a0617f7f699b9e0ea4);
+        
+    
+            var icon_d56dbf34b3c9718896aad40d7e17b198 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_106d9581341299b18b06ca6a262defab.bindTooltip(
+                `<div>
+                     Deoband,Uttar Pradesh,India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_106d9581341299b18b06ca6a262defab.setIcon(icon_d56dbf34b3c9718896aad40d7e17b198);
+            
+</script>
+</html>
